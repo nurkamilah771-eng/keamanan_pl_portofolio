@@ -3,7 +3,7 @@
 Repositori pribadi kelompok untuk praktikum mata kuliah Keamanan Perangkat Lunak,
 Program Studi D4 Rekayasa Perangkat Lunak, Politeknik Negeri Bengkalis.
 
-## Identitas Kelompok
+## Identitas
 
 - **Anggota 1:** [Nur kamilah] / [6304240031]
 - **Kelas:** [RPL 5B]
