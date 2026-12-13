@@ -6,7 +6,6 @@ Program Studi D4 Rekayasa Perangkat Lunak, Politeknik Negeri Bengkalis.
 ## Identitas Kelompok
 
 - **Anggota 1:** [Nur kamilah] / [6304240031]
-- **Anggota 2:** [Natasa Pittriani] / [6304240035]
 - **Kelas:** [RPL 5B]
 
 ## Aplikasi Latihan
